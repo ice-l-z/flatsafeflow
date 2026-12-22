@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Large artifacts & experiment outputs
+data/
+checkpoints/
+backups/
+results/
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.mp4
+*.gif
+
+# Local & OS
+.vscode/
+.idea/
+.workbuddy/
+.DS_Store
+Thumbs.db

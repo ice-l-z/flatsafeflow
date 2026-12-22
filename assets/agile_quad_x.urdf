@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<robot name="agile_quad_x">
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1.0"/>
+      <inertia ixx="0.0082" ixy="0" ixz="0" iyy="0.0082" iyz="0" izz="0.0149"/>
+    </inertial>
+    <visual name="fuselage_visual"><geometry><sphere radius="0.115"/></geometry>
+      <material name="carbon"><color rgba="0.055 0.06 0.065 1"/></material></visual>
+    <collision name="drone_sphere"><geometry><sphere radius="0.20"/></geometry></collision>
+  </link>
+  <link name="rotor_0">
+    <inertial><mass value="0"/><inertia ixx="0" ixy="0" ixz="0" iyy="0" iyz="0" izz="0"/></inertial>
+    <visual name="rotor_0_visual"><geometry><cylinder radius="0.075" length="0.012"/></geometry>
+      <material name="rotor_color_0"><color rgba="0.95 0.03 0.02 1.0"/></material></visual>
+  </link>
+  <joint name="rotor_joint_0" type="fixed">
+    <parent link="base_link"/><child link="rotor_0"/>
+    <origin xyz="0.120208152802 0.120208152802 0.025"/>
+  </joint>
+  <link name="rotor_1">
+    <inertial><mass value="0"/><inertia ixx="0" ixy="0" ixz="0" iyy="0" iyz="0" izz="0"/></inertial>
+    <visual name="rotor_1_visual"><geometry><cylinder radius="0.075" length="0.012"/></geometry>
+      <material name="rotor_color_1"><color rgba="0.02 0.15 0.95 1.0"/></material></visual>
+  </link>
+  <joint name="rotor_joint_1" type="fixed">
+    <parent link="base_link"/><child link="rotor_1"/>
+    <origin xyz="-0.120208152802 -0.120208152802 0.025"/>
+  </joint>
+  <link name="rotor_2">
+    <inertial><mass value="0"/><inertia ixx="0" ixy="0" ixz="0" iyy="0" iyz="0" izz="0"/></inertial>
+    <visual name="rotor_2_visual"><geometry><cylinder radius="0.075" length="0.012"/></geometry>
+      <material name="rotor_color_2"><color rgba="0.02 0.15 0.95 1.0"/></material></visual>
+  </link>
+  <joint name="rotor_joint_2" type="fixed">
+    <parent link="base_link"/><child link="rotor_2"/>
+    <origin xyz="-0.120208152802 0.120208152802 0.025"/>
+  </joint>
+  <link name="rotor_3">
+    <inertial><mass value="0"/><inertia ixx="0" ixy="0" ixz="0" iyy="0" iyz="0" izz="0"/></inertial>
+    <visual name="rotor_3_visual"><geometry><cylinder radius="0.075" length="0.012"/></geometry>
+      <material name="rotor_color_3"><color rgba="0.95 0.03 0.02 1.0"/></material></visual>
+  </link>
+  <joint name="rotor_joint_3" type="fixed">
+    <parent link="base_link"/><child link="rotor_3"/>
+    <origin xyz="0.120208152802 -0.120208152802 0.025"/>
+  </joint>
+</robot>
