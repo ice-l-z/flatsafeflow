@@ -106,8 +106,7 @@ def test_real_collision_detection(dynamic, kind):
 
 def test_perception_delay_range_noise_and_uncertainty():
     scenario = generate_scenario("T2_DynamicCrossing", 10)
-    scenario.static_pillars.append(StaticPillar(2.0, 0.0, 2.2, 6.5, 0.6))
-    scenario.static_pillars[-1] = StaticPillar(2.0, 0.0, 0.25, 6.5, 0.6)
+    scenario.static_pillars.append(StaticPillar(2.0, 0.0, 0.25, 6.5, 0.6))
     scenario.static_pillars.append(StaticPillar(100.0, 0.0, 0.25, 6.5, 0.6))
     perception = LocalNoisyDelayedPerception(seed=5, latency_ms=30.0, sense_range=9.0)
     state = QuadState(p=np.array([0.0, 0.0, 2.2]))
